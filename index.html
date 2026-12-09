@@ -40,6 +40,7 @@ table.wolf-grid td{vertical-align:top;}
 .s4{min-height:460px;}
 .s4c0{min-height:460px;background-color:#FFFFFF;}
 .s4b1{width:91.67%;margin-left:4.17%;margin-top:20px;}
+.s4b1 .wolf-thumb{cursor:zoom-in;}
 .s5{min-height:440px;}
 .s5c0{min-height:440px;background-color:#F3F5FA;}
 .s5b1{width:86.67%;margin-left:6.67%;margin-top:40px;}
@@ -110,6 +111,11 @@ table.wolf-grid td{vertical-align:top;}
 <div class="container-fluid">
 <div class="row g-0 wolf-section s4">
 <div class="s4c0 col-12 col-md-12 col-lg-12 col-xl-12">
+<div class="row g-0 wolf-block s4b1">
+<div class="col-6 col-md-4" style="padding:8px"><a class="wolf-thumb-link" href="#gallery1" role="button" data-bs-toggle="modal" data-bs-target="#gallery1" data-wolf-gallery="0"><img class="wolf-img wolf-thumb" src="index/image0.JPG" alt=""></a></div>
+<div class="col-6 col-md-4" style="padding:8px"><a class="wolf-thumb-link" href="#gallery1" role="button" data-bs-toggle="modal" data-bs-target="#gallery1" data-wolf-gallery="1"><img class="wolf-img wolf-thumb" src="index/image1.JPG" alt=""></a></div>
+<div class="col-6 col-md-4" style="padding:8px"><a class="wolf-thumb-link" href="#gallery1" role="button" data-bs-toggle="modal" data-bs-target="#gallery1" data-wolf-gallery="2"><img class="wolf-img wolf-thumb" src="index/image2.JPG" alt=""></a></div>
+</div>
 </div>
 </div>
 </div>
@@ -156,6 +162,25 @@ table.wolf-grid td{vertical-align:top;}
 </div>
 </div>
 </div>
+<div class="modal fade" id="gallery1" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-xl modal-dialog-centered"><div class="modal-content bg-transparent border-0">
+<div id="gallery1-slides" class="carousel slide" data-bs-interval="false" data-bs-theme="dark">
+<div class="carousel-inner">
+<div class="carousel-item active"><img class="d-block mx-auto mw-100" src="index/image0o.JPG" alt=""></div>
+<div class="carousel-item"><img class="d-block mx-auto mw-100" src="index/image1o.JPG" alt=""></div>
+<div class="carousel-item"><img class="d-block mx-auto mw-100" src="index/image2o.JPG" alt=""></div>
+</div>
+<button class="carousel-control-prev" type="button" data-bs-target="#gallery1-slides" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Previous</span></button>
+<button class="carousel-control-next" type="button" data-bs-target="#gallery1-slides" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Next</span></button>
+</div>
+</div></div></div>
 <script src="wolf_frameworks/bootstrap-5.3.9/bootstrap.bundle.min.js"></script>
+<script>
+document.querySelectorAll("[data-wolf-gallery]").forEach(function(link){
+link.addEventListener("click",function(){
+var carousel=document.querySelector(link.getAttribute("data-bs-target")+"-slides");
+bootstrap.Carousel.getOrCreateInstance(carousel,{interval:false}).to(parseInt(link.getAttribute("data-wolf-gallery"),10));
+});
+});
+</script>
 </body>
 </html>
