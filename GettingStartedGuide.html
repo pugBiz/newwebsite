@@ -1,0 +1,1408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="">
+<meta name="keywords" content="">
+<title>Getting Started Guide</title>
+<link rel="stylesheet" href="wolf_frameworks/bootstrap-5.3.9/bootstrap.min.css">
+<link href="https://fonts.googleapis.com/css?family=Lato:300|Noto+Sans|Pacifico|Titillium+Web&subset=latin,latin-ext&display=swap" rel="stylesheet">
+<style>
+body{background:#FFFFFF;margin:0;}
+.container-fluid{padding:0;}
+.wolf-section>div{position:relative;}
+.wolf-block{box-sizing:border-box;}
+.wolf-block img,.wolf-img{max-width:100%;height:auto;}
+table.wolf-grid{width:100%;border-collapse:collapse;}
+table.wolf-grid td{vertical-align:top;}
+@media (max-width:767px){.wolf-abs{position:static!important;width:auto!important;margin-left:0!important;margin-top:0!important;}}
+@font-face {
+  font-family: 'Glyphicons Halflings';
+
+  src: url('helper_frameworks/bootstrap_dist/fonts/glyphicons-halflings-regular.eot');
+  src: url('helper_frameworks/bootstrap_dist/fonts/glyphicons-halflings-regular.eot?#iefix') format('embedded-opentype'), url('helper_frameworks/bootstrap_dist/fonts/glyphicons-halflings-regular.woff2') format('woff2'), url('helper_frameworks/bootstrap_dist/fonts/glyphicons-halflings-regular.woff') format('woff'), url('helper_frameworks/bootstrap_dist/fonts/glyphicons-halflings-regular.ttf') format('truetype'), url('helper_frameworks/bootstrap_dist/fonts/glyphicons-halflings-regular.svg#glyphicons_halflingsregular') format('svg');
+}
+.glyphicon {
+  position: relative;
+  top: 1px;
+  display: inline-block;
+  font-family: 'Glyphicons Halflings';
+  font-style: normal;
+  font-weight: normal;
+  line-height: 1;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.glyphicon-asterisk:before {
+  content: "\002a";
+}
+.glyphicon-plus:before {
+  content: "\002b";
+}
+.glyphicon-euro:before,
+.glyphicon-eur:before {
+  content: "\20ac";
+}
+.glyphicon-minus:before {
+  content: "\2212";
+}
+.glyphicon-cloud:before {
+  content: "\2601";
+}
+.glyphicon-envelope:before {
+  content: "\2709";
+}
+.glyphicon-pencil:before {
+  content: "\270f";
+}
+.glyphicon-glass:before {
+  content: "\e001";
+}
+.glyphicon-music:before {
+  content: "\e002";
+}
+.glyphicon-search:before {
+  content: "\e003";
+}
+.glyphicon-heart:before {
+  content: "\e005";
+}
+.glyphicon-star:before {
+  content: "\e006";
+}
+.glyphicon-star-empty:before {
+  content: "\e007";
+}
+.glyphicon-user:before {
+  content: "\e008";
+}
+.glyphicon-film:before {
+  content: "\e009";
+}
+.glyphicon-th-large:before {
+  content: "\e010";
+}
+.glyphicon-th:before {
+  content: "\e011";
+}
+.glyphicon-th-list:before {
+  content: "\e012";
+}
+.glyphicon-ok:before {
+  content: "\e013";
+}
+.glyphicon-remove:before {
+  content: "\e014";
+}
+.glyphicon-zoom-in:before {
+  content: "\e015";
+}
+.glyphicon-zoom-out:before {
+  content: "\e016";
+}
+.glyphicon-off:before {
+  content: "\e017";
+}
+.glyphicon-signal:before {
+  content: "\e018";
+}
+.glyphicon-cog:before {
+  content: "\e019";
+}
+.glyphicon-trash:before {
+  content: "\e020";
+}
+.glyphicon-home:before {
+  content: "\e021";
+}
+.glyphicon-file:before {
+  content: "\e022";
+}
+.glyphicon-time:before {
+  content: "\e023";
+}
+.glyphicon-road:before {
+  content: "\e024";
+}
+.glyphicon-download-alt:before {
+  content: "\e025";
+}
+.glyphicon-download:before {
+  content: "\e026";
+}
+.glyphicon-upload:before {
+  content: "\e027";
+}
+.glyphicon-inbox:before {
+  content: "\e028";
+}
+.glyphicon-play-circle:before {
+  content: "\e029";
+}
+.glyphicon-repeat:before {
+  content: "\e030";
+}
+.glyphicon-refresh:before {
+  content: "\e031";
+}
+.glyphicon-list-alt:before {
+  content: "\e032";
+}
+.glyphicon-lock:before {
+  content: "\e033";
+}
+.glyphicon-flag:before {
+  content: "\e034";
+}
+.glyphicon-headphones:before {
+  content: "\e035";
+}
+.glyphicon-volume-off:before {
+  content: "\e036";
+}
+.glyphicon-volume-down:before {
+  content: "\e037";
+}
+.glyphicon-volume-up:before {
+  content: "\e038";
+}
+.glyphicon-qrcode:before {
+  content: "\e039";
+}
+.glyphicon-barcode:before {
+  content: "\e040";
+}
+.glyphicon-tag:before {
+  content: "\e041";
+}
+.glyphicon-tags:before {
+  content: "\e042";
+}
+.glyphicon-book:before {
+  content: "\e043";
+}
+.glyphicon-bookmark:before {
+  content: "\e044";
+}
+.glyphicon-print:before {
+  content: "\e045";
+}
+.glyphicon-camera:before {
+  content: "\e046";
+}
+.glyphicon-font:before {
+  content: "\e047";
+}
+.glyphicon-bold:before {
+  content: "\e048";
+}
+.glyphicon-italic:before {
+  content: "\e049";
+}
+.glyphicon-text-height:before {
+  content: "\e050";
+}
+.glyphicon-text-width:before {
+  content: "\e051";
+}
+.glyphicon-align-left:before {
+  content: "\e052";
+}
+.glyphicon-align-center:before {
+  content: "\e053";
+}
+.glyphicon-align-right:before {
+  content: "\e054";
+}
+.glyphicon-align-justify:before {
+  content: "\e055";
+}
+.glyphicon-list:before {
+  content: "\e056";
+}
+.glyphicon-indent-left:before {
+  content: "\e057";
+}
+.glyphicon-indent-right:before {
+  content: "\e058";
+}
+.glyphicon-facetime-video:before {
+  content: "\e059";
+}
+.glyphicon-picture:before {
+  content: "\e060";
+}
+.glyphicon-map-marker:before {
+  content: "\e062";
+}
+.glyphicon-adjust:before {
+  content: "\e063";
+}
+.glyphicon-tint:before {
+  content: "\e064";
+}
+.glyphicon-edit:before {
+  content: "\e065";
+}
+.glyphicon-share:before {
+  content: "\e066";
+}
+.glyphicon-check:before {
+  content: "\e067";
+}
+.glyphicon-move:before {
+  content: "\e068";
+}
+.glyphicon-step-backward:before {
+  content: "\e069";
+}
+.glyphicon-fast-backward:before {
+  content: "\e070";
+}
+.glyphicon-backward:before {
+  content: "\e071";
+}
+.glyphicon-play:before {
+  content: "\e072";
+}
+.glyphicon-pause:before {
+  content: "\e073";
+}
+.glyphicon-stop:before {
+  content: "\e074";
+}
+.glyphicon-forward:before {
+  content: "\e075";
+}
+.glyphicon-fast-forward:before {
+  content: "\e076";
+}
+.glyphicon-step-forward:before {
+  content: "\e077";
+}
+.glyphicon-eject:before {
+  content: "\e078";
+}
+.glyphicon-chevron-left:before {
+  content: "\e079";
+}
+.glyphicon-chevron-right:before {
+  content: "\e080";
+}
+.glyphicon-plus-sign:before {
+  content: "\e081";
+}
+.glyphicon-minus-sign:before {
+  content: "\e082";
+}
+.glyphicon-remove-sign:before {
+  content: "\e083";
+}
+.glyphicon-ok-sign:before {
+  content: "\e084";
+}
+.glyphicon-question-sign:before {
+  content: "\e085";
+}
+.glyphicon-info-sign:before {
+  content: "\e086";
+}
+.glyphicon-screenshot:before {
+  content: "\e087";
+}
+.glyphicon-remove-circle:before {
+  content: "\e088";
+}
+.glyphicon-ok-circle:before {
+  content: "\e089";
+}
+.glyphicon-ban-circle:before {
+  content: "\e090";
+}
+.glyphicon-arrow-left:before {
+  content: "\e091";
+}
+.glyphicon-arrow-right:before {
+  content: "\e092";
+}
+.glyphicon-arrow-up:before {
+  content: "\e093";
+}
+.glyphicon-arrow-down:before {
+  content: "\e094";
+}
+.glyphicon-share-alt:before {
+  content: "\e095";
+}
+.glyphicon-resize-full:before {
+  content: "\e096";
+}
+.glyphicon-resize-small:before {
+  content: "\e097";
+}
+.glyphicon-exclamation-sign:before {
+  content: "\e101";
+}
+.glyphicon-gift:before {
+  content: "\e102";
+}
+.glyphicon-leaf:before {
+  content: "\e103";
+}
+.glyphicon-fire:before {
+  content: "\e104";
+}
+.glyphicon-eye-open:before {
+  content: "\e105";
+}
+.glyphicon-eye-close:before {
+  content: "\e106";
+}
+.glyphicon-warning-sign:before {
+  content: "\e107";
+}
+.glyphicon-plane:before {
+  content: "\e108";
+}
+.glyphicon-calendar:before {
+  content: "\e109";
+}
+.glyphicon-random:before {
+  content: "\e110";
+}
+.glyphicon-comment:before {
+  content: "\e111";
+}
+.glyphicon-magnet:before {
+  content: "\e112";
+}
+.glyphicon-chevron-up:before {
+  content: "\e113";
+}
+.glyphicon-chevron-down:before {
+  content: "\e114";
+}
+.glyphicon-retweet:before {
+  content: "\e115";
+}
+.glyphicon-shopping-cart:before {
+  content: "\e116";
+}
+.glyphicon-folder-close:before {
+  content: "\e117";
+}
+.glyphicon-folder-open:before {
+  content: "\e118";
+}
+.glyphicon-resize-vertical:before {
+  content: "\e119";
+}
+.glyphicon-resize-horizontal:before {
+  content: "\e120";
+}
+.glyphicon-hdd:before {
+  content: "\e121";
+}
+.glyphicon-bullhorn:before {
+  content: "\e122";
+}
+.glyphicon-bell:before {
+  content: "\e123";
+}
+.glyphicon-certificate:before {
+  content: "\e124";
+}
+.glyphicon-thumbs-up:before {
+  content: "\e125";
+}
+.glyphicon-thumbs-down:before {
+  content: "\e126";
+}
+.glyphicon-hand-right:before {
+  content: "\e127";
+}
+.glyphicon-hand-left:before {
+  content: "\e128";
+}
+.glyphicon-hand-up:before {
+  content: "\e129";
+}
+.glyphicon-hand-down:before {
+  content: "\e130";
+}
+.glyphicon-circle-arrow-right:before {
+  content: "\e131";
+}
+.glyphicon-circle-arrow-left:before {
+  content: "\e132";
+}
+.glyphicon-circle-arrow-up:before {
+  content: "\e133";
+}
+.glyphicon-circle-arrow-down:before {
+  content: "\e134";
+}
+.glyphicon-globe:before {
+  content: "\e135";
+}
+.glyphicon-wrench:before {
+  content: "\e136";
+}
+.glyphicon-tasks:before {
+  content: "\e137";
+}
+.glyphicon-filter:before {
+  content: "\e138";
+}
+.glyphicon-briefcase:before {
+  content: "\e139";
+}
+.glyphicon-fullscreen:before {
+  content: "\e140";
+}
+.glyphicon-dashboard:before {
+  content: "\e141";
+}
+.glyphicon-paperclip:before {
+  content: "\e142";
+}
+.glyphicon-heart-empty:before {
+  content: "\e143";
+}
+.glyphicon-link:before {
+  content: "\e144";
+}
+.glyphicon-phone:before {
+  content: "\e145";
+}
+.glyphicon-pushpin:before {
+  content: "\e146";
+}
+.glyphicon-usd:before {
+  content: "\e148";
+}
+.glyphicon-gbp:before {
+  content: "\e149";
+}
+.glyphicon-sort:before {
+  content: "\e150";
+}
+.glyphicon-sort-by-alphabet:before {
+  content: "\e151";
+}
+.glyphicon-sort-by-alphabet-alt:before {
+  content: "\e152";
+}
+.glyphicon-sort-by-order:before {
+  content: "\e153";
+}
+.glyphicon-sort-by-order-alt:before {
+  content: "\e154";
+}
+.glyphicon-sort-by-attributes:before {
+  content: "\e155";
+}
+.glyphicon-sort-by-attributes-alt:before {
+  content: "\e156";
+}
+.glyphicon-unchecked:before {
+  content: "\e157";
+}
+.glyphicon-expand:before {
+  content: "\e158";
+}
+.glyphicon-collapse-down:before {
+  content: "\e159";
+}
+.glyphicon-collapse-up:before {
+  content: "\e160";
+}
+.glyphicon-log-in:before {
+  content: "\e161";
+}
+.glyphicon-flash:before {
+  content: "\e162";
+}
+.glyphicon-log-out:before {
+  content: "\e163";
+}
+.glyphicon-new-window:before {
+  content: "\e164";
+}
+.glyphicon-record:before {
+  content: "\e165";
+}
+.glyphicon-save:before {
+  content: "\e166";
+}
+.glyphicon-open:before {
+  content: "\e167";
+}
+.glyphicon-saved:before {
+  content: "\e168";
+}
+.glyphicon-import:before {
+  content: "\e169";
+}
+.glyphicon-export:before {
+  content: "\e170";
+}
+.glyphicon-send:before {
+  content: "\e171";
+}
+.glyphicon-floppy-disk:before {
+  content: "\e172";
+}
+.glyphicon-floppy-saved:before {
+  content: "\e173";
+}
+.glyphicon-floppy-remove:before {
+  content: "\e174";
+}
+.glyphicon-floppy-save:before {
+  content: "\e175";
+}
+.glyphicon-floppy-open:before {
+  content: "\e176";
+}
+.glyphicon-credit-card:before {
+  content: "\e177";
+}
+.glyphicon-transfer:before {
+  content: "\e178";
+}
+.glyphicon-cutlery:before {
+  content: "\e179";
+}
+.glyphicon-header:before {
+  content: "\e180";
+}
+.glyphicon-compressed:before {
+  content: "\e181";
+}
+.glyphicon-earphone:before {
+  content: "\e182";
+}
+.glyphicon-phone-alt:before {
+  content: "\e183";
+}
+.glyphicon-tower:before {
+  content: "\e184";
+}
+.glyphicon-stats:before {
+  content: "\e185";
+}
+.glyphicon-sd-video:before {
+  content: "\e186";
+}
+.glyphicon-hd-video:before {
+  content: "\e187";
+}
+.glyphicon-subtitles:before {
+  content: "\e188";
+}
+.glyphicon-sound-stereo:before {
+  content: "\e189";
+}
+.glyphicon-sound-dolby:before {
+  content: "\e190";
+}
+.glyphicon-sound-5-1:before {
+  content: "\e191";
+}
+.glyphicon-sound-6-1:before {
+  content: "\e192";
+}
+.glyphicon-sound-7-1:before {
+  content: "\e193";
+}
+.glyphicon-copyright-mark:before {
+  content: "\e194";
+}
+.glyphicon-registration-mark:before {
+  content: "\e195";
+}
+.glyphicon-cloud-download:before {
+  content: "\e197";
+}
+.glyphicon-cloud-upload:before {
+  content: "\e198";
+}
+.glyphicon-tree-conifer:before {
+  content: "\e199";
+}
+.glyphicon-tree-deciduous:before {
+  content: "\e200";
+}
+.glyphicon-cd:before {
+  content: "\e201";
+}
+.glyphicon-save-file:before {
+  content: "\e202";
+}
+.glyphicon-open-file:before {
+  content: "\e203";
+}
+.glyphicon-level-up:before {
+  content: "\e204";
+}
+.glyphicon-copy:before {
+  content: "\e205";
+}
+.glyphicon-paste:before {
+  content: "\e206";
+}
+.glyphicon-alert:before {
+  content: "\e209";
+}
+.glyphicon-equalizer:before {
+  content: "\e210";
+}
+.glyphicon-king:before {
+  content: "\e211";
+}
+.glyphicon-queen:before {
+  content: "\e212";
+}
+.glyphicon-pawn:before {
+  content: "\e213";
+}
+.glyphicon-bishop:before {
+  content: "\e214";
+}
+.glyphicon-knight:before {
+  content: "\e215";
+}
+.glyphicon-baby-formula:before {
+  content: "\e216";
+}
+.glyphicon-tent:before {
+  content: "\26fa";
+}
+.glyphicon-blackboard:before {
+  content: "\e218";
+}
+.glyphicon-bed:before {
+  content: "\e219";
+}
+.glyphicon-apple:before {
+  content: "\f8ff";
+}
+.glyphicon-erase:before {
+  content: "\e221";
+}
+.glyphicon-hourglass:before {
+  content: "\231b";
+}
+.glyphicon-lamp:before {
+  content: "\e223";
+}
+.glyphicon-duplicate:before {
+  content: "\e224";
+}
+.glyphicon-piggy-bank:before {
+  content: "\e225";
+}
+.glyphicon-scissors:before {
+  content: "\e226";
+}
+.glyphicon-bitcoin:before {
+  content: "\e227";
+}
+.glyphicon-btc:before {
+  content: "\e227";
+}
+.glyphicon-xbt:before {
+  content: "\e227";
+}
+.glyphicon-yen:before {
+  content: "\00a5";
+}
+.glyphicon-jpy:before {
+  content: "\00a5";
+}
+.glyphicon-ruble:before {
+  content: "\20bd";
+}
+.glyphicon-rub:before {
+  content: "\20bd";
+}
+.glyphicon-scale:before {
+  content: "\e230";
+}
+.glyphicon-ice-lolly:before {
+  content: "\e231";
+}
+.glyphicon-ice-lolly-tasted:before {
+  content: "\e232";
+}
+.glyphicon-education:before {
+  content: "\e233";
+}
+.glyphicon-option-horizontal:before {
+  content: "\e234";
+}
+.glyphicon-option-vertical:before {
+  content: "\e235";
+}
+.glyphicon-menu-hamburger:before {
+  content: "\e236";
+}
+.glyphicon-modal-window:before {
+  content: "\e237";
+}
+.glyphicon-oil:before {
+  content: "\e238";
+}
+.glyphicon-grain:before {
+  content: "\e239";
+}
+.glyphicon-sunglasses:before {
+  content: "\e240";
+}
+.glyphicon-text-size:before {
+  content: "\e241";
+}
+.glyphicon-text-color:before {
+  content: "\e242";
+}
+.glyphicon-text-background:before {
+  content: "\e243";
+}
+.glyphicon-object-align-top:before {
+  content: "\e244";
+}
+.glyphicon-object-align-bottom:before {
+  content: "\e245";
+}
+.glyphicon-object-align-horizontal:before {
+  content: "\e246";
+}
+.glyphicon-object-align-left:before {
+  content: "\e247";
+}
+.glyphicon-object-align-vertical:before {
+  content: "\e248";
+}
+.glyphicon-object-align-right:before {
+  content: "\e249";
+}
+.glyphicon-triangle-right:before {
+  content: "\e250";
+}
+.glyphicon-triangle-left:before {
+  content: "\e251";
+}
+.glyphicon-triangle-bottom:before {
+  content: "\e252";
+}
+.glyphicon-triangle-top:before {
+  content: "\e253";
+}
+.glyphicon-console:before {
+  content: "\e254";
+}
+.glyphicon-superscript:before {
+  content: "\e255";
+}
+.glyphicon-subscript:before {
+  content: "\e256";
+}
+.glyphicon-menu-left:before {
+  content: "\e257";
+}
+.glyphicon-menu-right:before {
+  content: "\e258";
+}
+.glyphicon-menu-down:before {
+  content: "\e259";
+}
+.glyphicon-menu-up:before {
+  content: "\e260";
+}
+.glyphicon-chevron-left,
+.carousel-control .glyphicon-chevron-right {
+  position: absolute;
+  top: 50%;
+  z-index: 5;
+  display: inline-block;
+  margin-top: -10px;
+}
+.glyphicon-chevron-left {
+  left: 50%;
+  margin-left: -10px;
+}
+.glyphicon-chevron-right {
+  right: 50%;
+  margin-right: -10px;
+}
+.glyphicon-chevron-left,
+  .carousel-control .glyphicon-chevron-right,
+  .carousel-control .icon-prev,
+  .carousel-control .icon-next {
+    width: 30px;
+    height: 30px;
+    margin-top: -10px;
+    font-size: 30px;
+  }
+.glyphicon-chevron-left,
+  .carousel-control .icon-prev {
+    margin-left: -10px;
+  }
+.glyphicon-chevron-right,
+  .carousel-control .icon-next {
+    margin-right: -10px;
+  }
+.hs1{min-height:72px;}
+.hs1c0{min-height:72px;background-color:#000000;}
+.hs1b1{width:100%;margin-left:0%;margin-top:2px;}
+.hs1b1{background-color:#000000;border:0;border-radius:0;}
+.hs1b1 .nav-link,.hs1b1 .dropdown-item{color:#FFFFFF;font-family:"Pacifico",sans-serif;font-size:46px;}
+.hs1b1 .navbar-brand{color:#FFFFFF;font-family:"Pacifico",sans-serif;font-size:46px;}
+.hs1b1 .nav-link:hover,.hs1b1 .nav-link:focus,.hs1b1 .dropdown-item:hover,.hs1b1 .dropdown-item:focus{color:#FFFFFF;background-color:#144354;}
+.hs1b1 .dropdown-menu{background-color:#000000;border:0;border-radius:0;}
+.hs1b1 .navbar-nav > .nav-item:nth-child(2) > .nav-link{font-family:"Titillium Web",sans-serif;font-size:24px;}
+.hs1b1 .navbar-nav > .nav-item:nth-child(3) > .nav-link{font-family:"Titillium Web",sans-serif;font-size:24px;}
+.hs1b1 .navbar-nav > .nav-item:nth-child(4) > .nav-link{font-family:"Titillium Web",sans-serif;font-size:24px;}
+.s1{min-height:116px;padding-right:5%;padding-left:5%;}
+.s1c0{min-height:116px;}
+.s1b1{width:100%;margin-left:0%;margin-top:24px;font-family:"Noto Sans",sans-serif;font-size:30px;color:#555555;text-align:left;line-height:1.25;min-height:65px;}
+.s2{min-height:104px;padding-top:20px;padding-right:2%;padding-bottom:20px;padding-left:2%;margin-top:109px;}
+.s2c0{min-height:104px;}
+.s2b1{width:100%;margin-left:0%;margin-top:29px;font-family:"Noto Sans",sans-serif;font-size:18px;color:#FFFFFF;text-align:center;line-height:1.25;background-color:#33A1C9;margin-right:10%;margin-left:10%;border-radius:4px;min-height:46px;display:flex;flex-direction:column;justify-content:center;}
+.s2b1:hover{background-color:#005392;color:#FFFFFF;}
+.s2c1{min-height:104px;}
+.s2c2{min-height:104px;}
+.s3{min-height:3489px;padding-top:30px;padding-right:5%;padding-bottom:30px;padding-left:5%;margin-top:98px;}
+.s3c0{min-height:3489px;}
+.s3b1{width:100%;margin-left:0%;margin-top:49px;}
+.s3b1 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s3b1 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s3b1 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s3b1 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s3b1 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s3b2{width:100%;margin-left:0%;margin-top:23px;}
+.s3b2 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s3b2 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s3b2 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s3b2 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s3b2 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s3b3{width:100%;margin-left:0%;margin-top:30px;}
+.s3b3 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s3b3 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s3b3 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s3b3 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s3b3 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s3b4{width:100%;margin-left:0%;margin-top:15px;}
+.s3b4 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s3b4 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s3b4 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s3b4 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s3b4 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s3b5{width:100%;margin-left:0%;margin-top:43px;}
+.s3b5 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s3b5 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s3b5 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s3b5 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s3b5 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s3b6{width:100%;margin-left:0%;margin-top:31px;}
+.s3b6 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s3b6 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s3b6 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s3b6 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s3b6 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s3b7{width:100%;margin-left:0%;margin-top:41px;}
+.s3b7 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s3b7 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s3b7 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s3b7 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s3b7 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s3b8{width:100%;margin-left:0%;margin-top:361px;}
+.s3b8 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s3b8 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s3b8 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s3b8 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s3b8 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s3b9{width:100%;margin-left:0%;margin-top:38px;}
+.s3b9 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s3b9 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s3b9 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s3b9 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s3b9 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s3b10{width:100%;margin-left:0%;margin-top:20px;}
+.s3b10 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s3b10 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s3b10 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s3b10 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s3b10 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s4{min-height:1645px;padding-top:30px;padding-right:5%;padding-bottom:30px;padding-left:5%;margin-top:152px;}
+.s4c0{min-height:1645px;}
+.s4b1{width:100%;margin-left:0%;margin-top:69px;font-family:"Noto Sans",sans-serif;font-size:30px;color:#555555;text-align:left;line-height:1.25;min-height:51px;}
+.s4b2{width:100%;margin-left:0%;margin-top:32px;}
+.s4b2 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s4b2 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s4b2 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s4b2 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s4b2 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s4b3{width:100%;margin-left:0%;margin-top:15px;}
+.s4b3 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s4b3 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s4b3 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s4b3 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s4b3 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s4b4{width:100%;margin-left:0%;margin-top:33px;}
+.s4b4 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s4b4 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s4b4 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s4b4 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s4b4 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s4b5{width:100%;margin-left:0%;margin-top:52px;}
+.s4b5 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s4b5 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s4b5 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s4b5 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s4b5 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s5{min-height:1734px;padding-top:30px;padding-right:5%;padding-bottom:30px;padding-left:5%;margin-top:80px;}
+.s5c0{min-height:1734px;}
+.s5b1{width:100%;margin-left:0%;margin-top:46px;font-family:"Noto Sans",sans-serif;font-size:30px;color:#555555;text-align:left;line-height:1.25;min-height:51px;}
+.s5b2{width:100%;margin-left:0%;margin-top:38px;}
+.s5b2 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s5b2 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s5b2 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s5b2 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s5b2 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s5b3{width:100%;margin-left:0%;margin-top:11px;}
+.s5b3 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s5b3 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s5b3 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s5b3 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s5b3 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s5b4{width:100%;margin-left:0%;margin-top:42px;}
+.s5b4 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s5b4 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s5b4 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s5b4 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s5b4 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s5b5{width:100%;margin-left:0%;margin-top:28px;}
+.s5b5 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s5b5 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s5b5 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s5b5 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s5b5 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s5b6{width:100%;margin-left:0%;margin-top:23px;}
+.s5b6 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s5b6 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s5b6 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s5b6 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s5b6 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s6{min-height:737px;padding-top:30px;padding-right:5%;padding-bottom:30px;padding-left:5%;margin-top:180px;}
+.s6c0{min-height:737px;}
+.s6b1{width:100%;margin-left:0%;margin-top:37px;font-family:"Noto Sans",sans-serif;font-size:30px;color:#555555;text-align:left;line-height:1.25;min-height:51px;}
+.s6b2{width:100%;margin-left:0%;margin-top:21px;}
+.s6b2 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s6b2 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s6b2 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s6b2 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s6b2 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s6b3{width:100%;margin-left:0%;margin-top:23px;}
+.s6b3 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s6b3 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s6b3 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s6b3 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s6b3 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s7{min-height:1026px;padding-top:30px;padding-right:5%;padding-bottom:30px;padding-left:5%;margin-top:167px;}
+.s7c0{min-height:1026px;}
+.s7b1{width:100%;margin-left:0%;margin-top:46px;font-family:"Noto Sans",sans-serif;font-size:30px;color:#555555;text-align:left;line-height:1.25;min-height:51px;}
+.s7b2{width:100%;margin-left:0%;margin-top:5px;font-family:"Noto Sans",sans-serif;font-size:21px;color:#555555;text-align:left;line-height:1.25;min-height:53px;}
+.s7b3{width:100%;margin-left:0%;margin-top:38px;}
+.s7b3 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s7b3 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s7b3 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s7b3 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s7b3 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s7b4{width:100%;margin-left:0%;margin-top:35px;}
+.s7b4 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s7b4 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s7b4 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s7b4 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s7b4 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s7b5{width:100%;margin-left:0%;margin-top:48px;}
+.s7b5 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s7b5 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s7b5 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s7b5 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s7b5 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s7b6{width:100%;margin-left:0%;margin-top:12px;}
+.s7b6 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s7b6 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s7b6 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s7b6 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s7b6 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s8{min-height:1119px;padding-top:30px;padding-right:5%;padding-bottom:30px;padding-left:5%;margin-top:83px;}
+.s8c0{min-height:1119px;}
+.s8b1{width:100%;margin-left:0%;margin-top:58px;font-family:"Noto Sans",sans-serif;font-size:30px;color:#555555;text-align:left;line-height:1.25;min-height:51px;}
+.s8b2{width:100%;margin-left:0%;margin-top:57px;}
+.s8b2 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s8b2 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s8b2 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s8b2 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s8b2 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.s8b3{width:100%;margin-left:0%;margin-top:18px;}
+.s8b3 .wolf-panel{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.s8b3 .wolf-panel-body{font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s8b3 .wolf-panel-head{display:block;cursor:pointer;text-decoration:none;font-family:"Noto Sans",sans-serif;font-size:20px;color:#4f4c4c;text-align:left;background-color:#FFFFFF;}
+.s8b3 .wolf-panel-head::after{content:"\25BE";float:right;}
+.s8b3 .wolf-panel-head[aria-expanded=true]::after{content:"\25B4";}
+.fs1{min-height:528px;padding-right:5%;padding-left:5%;}
+.fs1c0{min-height:528px;background-color:#FFFFFF;}
+.fs1b1{width:100%;margin-left:0%;margin-top:51px;font-family:"Lato",sans-serif;font-size:15px;color:#000000;text-align:center;min-height:45px;}
+.fs1b2{width:100%;margin-left:0%;margin-top:40px;font-family:"Lato",sans-serif;font-size:25px;color:#000000;text-align:center;line-height:1.25;min-height:57px;}
+.fs1b3{width:100%;margin-left:0%;margin-top:34px;font-family:"Lato",sans-serif;font-size:15px;color:#000000;text-align:center;line-height:1.25;min-height:29px;}
+.fs1b4{width:100%;margin-left:0%;margin-top:47px;font-family:"Lato",sans-serif;font-size:15px;color:#555555;text-align:center;padding-top:10px;padding-right:10px;padding-bottom:10px;padding-left:10px;min-height:65px;}
+</style>
+</head>
+<body>
+<div class="container-fluid">
+<div class="row g-0 wolf-section hs1">
+<div class="hs1c0 col-12 col-md-12 col-lg-12 col-xl-12">
+<nav class="navbar navbar-expand-md wolf-block hs1b1" data-bs-theme="dark">
+<div class="container-fluid">
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar1" aria-controls="navbar1" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="navbar1">
+<ul class="navbar-nav">
+<li class="nav-item"><a class="nav-link" href="index.html">Wolf</a></li>
+<li class="nav-item"><a class="nav-link" href="https://itunes.apple.com/us/app/wolf-2/id1384505386?ls=1&amp;mt=12">Download</a></li>
+<li class="nav-item"><a class="nav-link" href="Demo-WolfWebsiteDesignerforMac.html">Feature demos</a></li>
+<li class="nav-item"><a class="nav-link" href="ContactUs.html">Support</a></li>
+</ul>
+</div>
+</div>
+</nav>
+</div>
+</div>
+</div>
+<div class="container-fluid">
+<div class="row g-0 wolf-section s1">
+<div class="s1c0 col-12 col-md-12 col-lg-12 col-xl-12">
+<div class="wolf-block s1b1">Getting Started With Wolf For Mac</div>
+</div>
+</div>
+</div>
+<div class="container-fluid">
+<div class="row g-0 wolf-section s2">
+<div class="s2c0 col-12 col-md-4 col-lg-4 col-xl-4">
+<a href="https://www.youtube.com/playlist?list=PLWAtvAfyUzIQIOKTuM5BILa8O3FFAM3xK" target="_self" style="text-decoration:none;color:inherit"><div class="wolf-block s2b1">Mac Edition Videos</div>
+</a>
+</div>
+<div class="s2c1 col-12 col-md-4 col-lg-4 col-xl-4">
+</div>
+<div class="s2c2 col-12 col-md-4 col-lg-4 col-xl-4">
+</div>
+</div>
+</div>
+<div class="container-fluid">
+<div class="row g-0 wolf-section s3">
+<div class="s3c0 col-12 col-md-12 col-lg-12 col-xl-12">
+<div class="wolf-block s3b1"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel1" role="button" aria-expanded="false" aria-controls="panel1">How to add new objects</a>
+<div id="panel1" class="collapse"><div class="wolf-panel-body"> When adding new objects, please make sure you are adding it to an available empty space "inside" a responsive section. When a new object is dragged over, you will see the cursor turn into a "+" symbol when the editor identifies there is sufficient space for a new object.</div></div>
+</div></div>
+<div class="wolf-block s3b2"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel2" role="button" aria-expanded="false" aria-controls="panel2">How to modify font style and color</a>
+<div id="panel2" class="collapse"><div class="wolf-panel-body">1. Open Inspector Panel, click "Formats" tab
+2. Select text box
+3. Modify "Font Style and Font Size" in Inspector Panel to modify text size and style 
+4. Click on "Color - Text" to update font color</div></div>
+</div></div>
+<div class="wolf-block s3b3"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel3" role="button" aria-expanded="false" aria-controls="panel3">How to customize table grid style</a>
+<div id="panel3" class="collapse"><div class="wolf-panel-body">To format a table grid, please see these steps:
+1. Select table grid
+2. Use the Inspector Panel to apply formatting
+3. From the Inspector Panel, customize table font color, style and font size. You will also be able to adjust text alignment and grid cell background color. To apply formatting to a specific cell inside the table, please first click on the cell (checkmark icon will be displayed) and then adjust properties from Inspector Panel.</div></div>
+</div></div>
+<div class="wolf-block s3b4"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel4" role="button" aria-expanded="false" aria-controls="panel4">How to add custom HTML code</a>
+<div id="panel4" class="collapse"><div class="wolf-panel-body">You can add custom code directly into text boxes.  Whenever you add custom code into a text box, whether it's HTML, JavaScript or CSS, don't forget to set the text box's formatting to "Ignore Text Line Breaks".
+
+This is an option under the "Formatting" tab of the Inspector Panel.  This change will allow Wolf to output your custom code without any line breaks, otherwise you will see line break tags being inserted between lines, this may cause custom code errors.
+
+If you are adding custom code to embed widgets, please note some third party widgets require online connection in order to load properly.  In these cases, these widgets may load as blank spaces in local preview, you may need to export the page and publish to your website before you can see the widget loading.
+</div></div>
+</div></div>
+<div class="wolf-block s3b5"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel5" role="button" aria-expanded="false" aria-controls="panel5">How to complete Page Preferences with search engine meta tags</a>
+<div id="panel5" class="collapse"><div class="wolf-panel-body">Use Page Preferences to customize page properties such as title, page file name and meta tags.
+You will also be able to enter custom meta keywords and meta descriptions, these fields are not displayed on the page but will be used by search engines for indexing your page.</div></div>
+</div></div>
+<div class="wolf-block s3b6"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel6" role="button" aria-expanded="false" aria-controls="panel6">How to export and publish website</a>
+<div id="panel6" class="collapse"><div class="wolf-panel-body">After you complete your design, please use the export features to export your design to source file format.  Exported files will be ready for publishing to your website.
+
+For example, exporting a page with file name “index.html” will generate the HTML file and a folder containing media files (such as photos) used on the page.  Exported files may also contain additional folders for web frameworks and scripts.
+
+For this example, please publish both “index.html” and source file folders to the same web server directory.  If you make a change to the design, please note these files need to be updated to reflect the latest change.  
+
+Depending on your web host, there are a few different ways you can publish your files.  Here are the most common options:
+- publish by uploading the files directly through your web host’s file manager
+- publish using your own FTP client.  If you do not already have a FTP client, there are a number of great FTP client apps available, both free and paid.  Many of our users like:
+- FileZilla
+- CyberDuck
+- Transmit
+
+The upload process is usually quite straight forward, but each web service provider may have slightly different setups.   Please get in touch with your web host for more detailed instructions on how to upload files to your website.
+</div></div>
+</div></div>
+<div class="wolf-block s3b7"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel7" role="button" aria-expanded="false" aria-controls="panel7">How to delete or duplicate a page</a>
+<div id="panel7" class="collapse"><div class="wolf-panel-body">Please open the page listing panel to delete and duplicate a web page, see steps below:
+1. Toolbar > Page Listings
+2. Select the page you wish to delete
+3. Choose “Delete”
+4. Choose “Save”</div></div>
+</div></div>
+<div class="wolf-block s3b8"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel8" role="button" aria-expanded="false" aria-controls="panel8">Web fonts vs regular system fonts</a>
+<div id="panel8" class="collapse"><div class="wolf-panel-body">For the best user experience, we would suggest selecting a “web font” for your design.  When designing using a local system font, your website font style may vary in appearance because not all systems and devices support the same set of fonts.  Using web fonts help your website render more consistently across different devices.
+
+Wolf provides a number of the most widely used Google web fonts.  These fonts appear at the top of the font list in the font selector.  You can also customize settings so the font selector only show web fonts by going to Menu > “Wolf Website Designer 2” > Preferences > “Fonts” > “Show web fonts only”
+
+Custom fonts:
+Other than the bundled Google web fonts, Wolf will also retrieve all fonts installed on your Mac. You can manually download and install new web fonts and use these fonts in your design.
+
+Depending on the web font you use, you may need to include a link to it in the Custom Header code in order to ensure the font is fully loaded when the website loads.  If you use Google Web Fonts, Google will automatically generate the link you need which can be copied and pasted into Custom Header Code (available under Page Preferences)</div></div>
+</div></div>
+<div class="wolf-block s3b9"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel9" role="button" aria-expanded="false" aria-controls="panel9">How to import files from Wolf 1 into Wolf 2 for Mac</a>
+<div id="panel9" class="collapse"><div class="wolf-panel-body">To import files from Wolf 1, please see steps below:
+1. From Wolf 2, go to File > “Import Files From Previous Versions”
+2. From the file open panel, select all design files saved from Wolf 1
+
+A new file compatible with Wolf 2 will be created.</div></div>
+</div></div>
+<div class="wolf-block s3b10"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel10" role="button" aria-expanded="false" aria-controls="panel10">How to migrate from HTML Egg to Wolf</a>
+<div id="panel10" class="collapse"><div class="wolf-panel-body">Wolf is not able to directly read HTML Egg files, but all of our web design apps share a number of common attributes which make it relatively easy for users to migrate websites between apps.
+
+If you are rebuilding a website originally developed in HTML Egg, here are a few design tips to help you with migration:
+
+- During the rebuild process, any existing widgets and code segments can be reused.
+
+- If you use “Custom Header Code”, code can be directly copied and pasted between the “Custom Header” field from Page Properties.
+
+- Use shared header and shared footer for content that you wish to present on all pages in the website. Wolf use “Shared Header” and “Shared Footer”, this is the same as “Basetemplate” in HTML Egg.
+
+If you run into any issues during migration, our support team is here to help.  Please do not hesitate to contact us with any questions.</div></div>
+</div></div>
+</div>
+</div>
+</div>
+<div class="container-fluid">
+<div class="row g-0 wolf-section s4">
+<div class="s4c0 col-12 col-md-12 col-lg-12 col-xl-12">
+<div class="wolf-block s4b1">Links</div>
+<div class="wolf-block s4b2"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel11" role="button" aria-expanded="false" aria-controls="panel11">How to create a hyperlink</a>
+<div id="panel11" class="collapse"><div class="wolf-panel-body">Right click or control-click on object and choose "Hyperlink".
+The link option settings control how the link "launches". In most scenarios, you will only need to select between "self" (same window as link) and "new" (brand new browser tab). The "parent" option is used only if you're using frames on the page.
+
+We recommend exporting the page and launching the exported HTML source file in order to fully test out links.  If you are working with a website containing multiple pages, please export all pages to the same output folder when testing relative links.
+
+Please note Wolf 2 For Mac does not connect to the internet,  external links and custom widgets requiring online connection will not be active in built-in preview.</div></div>
+</div></div>
+<div class="wolf-block s4b3"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel12" role="button" aria-expanded="false" aria-controls="panel12">How to create links to email and phone number</a>
+<div id="panel12" class="collapse"><div class="wolf-panel-body">For emails, please add a hyperlink in the following format: "mailto:me@domain.com", replace me@domain.com with your own email.
+For phone numbers, please use a link in the format of "tel:123456789", this link will only trigger the phone app if used on a device that supports calls. For example, this link will allow users to call if the user activates the phone link on a mobile device. If the user activates the link on a computer not capable of making phone calls, the link will not trigger any actions.</div></div>
+</div></div>
+<div class="wolf-block s4b4"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel13" role="button" aria-expanded="false" aria-controls="panel13">How to link to different sections within a page
+ </a>
+<div id="panel13" class="collapse"><div class="wolf-panel-body"> To link to a responsive section on a web page, please use a web hyperlink in the format of "#sectionID", replace sectionID with the customized ID you have assigned to the section.
+To assign a section ID:
+1. Select responsive section
+2. Choose "Format" tab of Inspector Panel 
+3. Enter a unique section ID
+Please select an ID that does not contain spaces.
+
+ We will set up an example to help illustrate:
+1. Let's create two pages in this website: page1.html and page2.html
+2. On page1, let's create "page1sectionA", if you wish to link to sectionA from within the "same" page, you may create a link directly to #sectionA
+3. If you wish to link to "page1sectionA" from page2, please create a link in the format of: page1.html#page1sectionA
+4. If you wish to apply these links in a footer or header that is shared by many different pages in the website, please always remember to use the full page file name followed by the anchor section ID. (i.e. page.html#sectionID)</div></div>
+</div></div>
+<div class="wolf-block s4b5"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel14" role="button" aria-expanded="false" aria-controls="panel14">How to set up links for a dropdown menu
+ </a>
+<div id="panel14" class="collapse"><div class="wolf-panel-body">Add a dropdown  menu:
+- Drag and drop "Dropdown Menu" to canvas
+- Right click on menu and go to "Table" to customize menu items
+- If you are adding the menu to a responsive section, please make sure you're working in a "Single Column Section"
+
+Add submenu items:
+- Right click on a menu item and choose "Table" > "Insert Row", repeat this action to add multiple submenu items
+- Customize link label, right click on cell and choose "Hyperlink" to add links
+- Leave unneeded table cells blank (you do not need to fill in all the table cells)
+
+Tips:
+- Always assign links to the "second level" menu items, do not assign links to the "top level" items.
+- Links assigned to top menu items will be ignored as top level clicks are designed to open the associated submenu.
+- Try to add the menu to the shared "header" so the menu is automatically inherited by all pages in the website.
+
+We recommend exporting the page and launching the exported HTML source file in order to fully test out links.  If you are working with a website containing multiple pages, please export all pages to the same output folder when testing relative links.</div></div>
+</div></div>
+</div>
+</div>
+</div>
+<div class="container-fluid">
+<div class="row g-0 wolf-section s5">
+<div class="s5c0 col-12 col-md-12 col-lg-12 col-xl-12">
+<div class="wolf-block s5b1">Responsive Sections</div>
+<div class="wolf-block s5b2"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel15" role="button" aria-expanded="false" aria-controls="panel15">What is the difference between a responsive section and a table grid</a>
+<div id="panel15" class="collapse"><div class="wolf-panel-body">A "responsive section" auto resizes its layouts when viewed on a mobile size client. For example, a "two column" responsive section will automatically fold to form a stacked single column. All contents inside the sections inherit the responsive properties and will rearrange layouts according to the section locations.
+
+A regular "table grid" is static. While the width of the table grid will resize to respond to different sized screens, the number of columns will stay the same (does not fold or stack)</div></div>
+</div></div>
+<div class="wolf-block s5b3"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel16" role="button" aria-expanded="false" aria-controls="panel16">How to adjust spacing between responsive sections</a>
+<div id="panel16" class="collapse"><div class="wolf-panel-body">1. Click to select responsive section
+2. Open Formatting (second tab) of Inspector Panel
+3. Adjust "Padding", "Margin" and "Section Column Padding" settings</div></div>
+</div></div>
+<div class="wolf-block s5b4"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel17" role="button" aria-expanded="false" aria-controls="panel17">How to customize responsive column layout</a>
+<div id="panel17" class="collapse"><div class="wolf-panel-body"> 1. Click inside a responsive section column
+2. Open Inspector Panel > Formatting Tab (second tab) 
+3. Update Responsive Grid Settings
+
+The Bootstrap framework maps to 12 grid spaces across the page, the grid spacings are then split out proportionally for multiple columns.  As an example, the default settings for a "two column" responsive section splits the 12 grid spaces, so each column occupies 6 grids.
+
+Mobile devices map to extra small screen size, each column will occupy 12 grids (the full screen width), this allows the section columns to automatically stack on mobile devices.
+
+ TIP: Please keep default responsive grid settings unless you are experienced with the Bootstrap Grid System. Wrong settings create layout problems!</div></div>
+</div></div>
+<div class="wolf-block s5b5"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel18" role="button" aria-expanded="false" aria-controls="panel18">How to apply image background to a section</a>
+<div id="panel18" class="collapse"><div class="wolf-panel-body"> 1. Open Inspector Panel, click "Objects" tab (first tab)
+2. Drag and drop "Background Pattern" onto the canvas or into a responsive section 
+3. Select image you wish to use as background
+To remove un-wanted background, please right click (or control-click) on background image and choose "Remove Background Image"</div></div>
+</div></div>
+<div class="wolf-block s5b6"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel19" role="button" aria-expanded="false" aria-controls="panel19">How to apply video background to a section</a>
+<div id="panel19" class="collapse"><div class="wolf-panel-body">1. Drag and drop "Background Pattern" object from Inspector panel to the canvas, place into any responsive section
+2. Select video file
+3. Select image file as placeholder image. (image will be displayed before video fully loads)
+
+The video background is currently designed to be horizontally centered on the device, the video width will adjust to fit the screen width but the background is designed to occupy the full screen height.
+
+General guidelines for adding video backgrounds:
+- Test video background in "Preview".  (Please note video backgrounds do not show in the editor, please use "Preview" or publish the page in order to test the video background)
+- When using a video background, we also recommend adding a photo as the "image background", this allows the page to display the image background while the video is downloading, providing the web visitor with a better experience.
+- While you can technically add any sized video as the background, please keep the file size in mind as you select videos.  A smaller video will load faster and will consume less server bandwidth.  Try to keep your video file size under 10 mb.  If you're looking for examples of videos suitable for website backgrounds, check out <a href=https://coverr.co>https://coverr.co</a></div></div>
+</div></div>
+</div>
+</div>
+</div>
+<div class="container-fluid">
+<div class="row g-0 wolf-section s6">
+<div class="s6c0 col-12 col-md-12 col-lg-12 col-xl-12">
+<div class="wolf-block s6b1">Interactive Design Elements</div>
+<div class="wolf-block s6b2"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel20" role="button" aria-expanded="false" aria-controls="panel20">How to create a Collapsible Image Panel</a>
+<div id="panel20" class="collapse"><div class="wolf-panel-body">
+1. Drag and drop "Collapsible Image Panel" object from Inspector panel to the canvas, place into any responsive section
+2. Add Image
+3. Customize title and description, edit formatting and apply links as needed
+4. Preview web page using the built-in Desktop and Mobile preview
+5. Click on image in preview mode to test out interactive features with the collapsible panel</div></div>
+</div></div>
+<div class="wolf-block s6b3"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel21" role="button" aria-expanded="false" aria-controls="panel21">How to create a photo with hover caption</a>
+<div id="panel21" class="collapse"><div class="wolf-panel-body">1. Drag and drop "Image With Hover Caption" object from Inspector panel to the canvas, place into any responsive section
+2. Add Image
+3. Customize title and description, edit formatting and apply links as needed
+4. Preview web page using the built-in Desktop and Mobile tool
+5. Hover on image in preview mode to test out interactive features </div></div>
+</div></div>
+</div>
+</div>
+</div>
+<div class="container-fluid">
+<div class="row g-0 wolf-section s7">
+<div class="s7c0 col-12 col-md-12 col-lg-12 col-xl-12">
+<div class="wolf-block s7b1">Web Forms</div>
+<div class="wolf-block s7b2">The web form elements are part of the in-app purchase component in Wolf 2 For Mac. </div>
+<div class="wolf-block s7b3"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel22" role="button" aria-expanded="false" aria-controls="panel22">How to add web form objects</a>
+<div id="panel22" class="collapse"><div class="wolf-panel-body">Form features allow users to create website contact forms with modern form elements including text fields, checkboxes, dropdown lists, multiple choice selectors, Google reCAPTCHA and more.  To add form objects, please drag and drop the form objects into a responsive section.  Please note form objects are only available in the Objects list once you have unlocked the web form component through in-app purchase.
+
+While you can add web form objects to any page in the website, we recommend creating a dedicated contact form page.</div></div>
+</div></div>
+<div class="wolf-block s7b4"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel23" role="button" aria-expanded="false" aria-controls="panel23">How to customize web form text field placeholders</a>
+<div id="panel23" class="collapse"><div class="wolf-panel-body">When adding a text field or email text field object, a default placeholder value will appear within the field.  This is the optional placeholder, you can customize or remove this placeholder text as desired.  The placeholder is a "hint" that describes what you expect the user to enter into the form field.  Placeholder values are displayed in light gray before the user enters anythings into the form field.</div></div>
+</div></div>
+<div class="wolf-block s7b5"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel24" role="button" aria-expanded="false" aria-controls="panel24">How to create new multiple choice selection item</a>
+<div id="panel24" class="collapse"><div class="wolf-panel-body">To add additional multiple choice option, please right click (or control-click) on multiple choice and choose "Add Multiple Choice Option".</div></div>
+</div></div>
+<div class="wolf-block s7b6"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel25" role="button" aria-expanded="false" aria-controls="panel25">How to test out web forms</a>
+<div id="panel25" class="collapse"><div class="wolf-panel-body">Wolf 2 for Mac allows you to preview web form layouts directly within the app, please publish the form to a web server with support for PHP to fully test form submission and email notification features.</div></div>
+</div></div>
+</div>
+</div>
+</div>
+<div class="container-fluid">
+<div class="row g-0 wolf-section s8">
+<div class="s8c0 col-12 col-md-12 col-lg-12 col-xl-12">
+<div class="wolf-block s8b1">Website Management</div>
+<div class="wolf-block s8b2"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel26" role="button" aria-expanded="false" aria-controls="panel26">How to create a common site theme using shared header and shared footer</a>
+<div id="panel26" class="collapse"><div class="wolf-panel-body">If you have more than one page in the website, using a shared header and shared footer will help you maintain a consistent look across different pages.
+
+Using shared header and footer is optional. When defined, all pages in the website will automatically inherit designs from these files.
+
+Website header is displayed at the very top of the page, above the page content.
+
+Website footer is displayed at the very end of the page, below the page content.
+
+Header and footer are added to pages in the website in "Web Preview" mode and when published.</div></div>
+</div></div>
+<div class="wolf-block s8b3"><div class="wolf-panel">
+<a class="wolf-panel-head" data-bs-toggle="collapse" href="#panel27" role="button" aria-expanded="false" aria-controls="panel27">How to add website fav icons</a>
+<div id="panel27" class="collapse"><div class="wolf-panel-body">1. Prepare fav icon images and size them at 16x16, 32x32 and 96x96
+2. Open your website in Wolf, navigate to "website_shared_header", go to Settings > Page Preferences and enter the following into "Custom Header Code"
+<textarea readonly style="width:100%;"><link rel="icon" type="image/png" href="favicon-16x16.png" sizes="16x16"></textarea>
+
+<textarea readonly style="width:100%;"><link rel="icon" type="image/png" href="favicon-32x32.png" sizes="32x32"></textarea>
+
+<textarea readonly style="width:100%;"><link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96"></textarea>
+3. Export and upload source files and the fav icons to your website
+4. Clear browser cache (very important) and visit your website to check on the new favicons
+
+Please reference video tutorial at <a href=https://youtu.be/GY-bneeeJq4>https://youtu.be/GY-bneeeJq4</a>
+</div></div>
+</div></div>
+</div>
+</div>
+</div>
+<div class="container-fluid">
+<div class="row g-0 wolf-section fs1">
+<div class="fs1c0 col-12 col-md-12 col-lg-12 col-xl-12">
+<div class="wolf-block fs1b1"><span class="glyphicon glyphicon-heart-empty" aria-hidden="true" style="font-size:3em;"></span></div>
+<div class="wolf-block fs1b2">Proudly made with Wolf</div>
+<a href="https://www.aidaluu.com/CompareWebsiteDesignSoftware.html" target="_self" style="text-decoration:none;color:inherit"><div class="wolf-block fs1b3">Compare Web Design Apps</div>
+</a>
+<div class="wolf-block fs1b4">Special thanks to the incredibly talented folks from <a href=http://www.coverr.co>Coverr</a>, <a href=https://www.pexels.com>Pexels</a>, <a href=http://getbootstrap.com>Bootstrap</a>, <a href=http://glyphicons.com>GlyphIcons</a> and <a href=https://fonts.google.com/>Google Web Fonts</a>.</div>
+</div>
+</div>
+</div>
+<script src="wolf_frameworks/bootstrap-5.3.9/bootstrap.bundle.min.js"></script>
+</body>
+</html>
