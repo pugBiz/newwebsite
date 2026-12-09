@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="">
+<meta name="keywords" content="">
+<title>Shop</title>
+<link rel="stylesheet" href="wolf_frameworks/bootstrap-5.3.9/bootstrap.min.css">
+<style>
+body{background:#FFFFFF;margin:0;}
+.container-fluid{padding:0;}
+.wolf-section>div{position:relative;}
+.wolf-block{box-sizing:border-box;}
+.wolf-block img,.wolf-img{max-width:100%;height:auto;}
+table.wolf-grid{width:100%;border-collapse:collapse;}
+table.wolf-grid td{vertical-align:top;}
+@media (max-width:767px){.wolf-abs{position:static!important;width:auto!important;margin-left:0!important;margin-top:0!important;}}
+.hs1{min-height:80px;}
+.hs1c0{min-height:80px;}
+.hs1b1{width:100%;margin-left:0%;margin-top:0px;}
+.hs1b1{background-color:#FFFFFF;border:0;border-radius:0;}
+.hs1b1 .nav-link,.hs1b1 .dropdown-item{color:#1D1D1F;font-family:"Helvetica Neue",sans-serif;font-size:24px;}
+.hs1b1 .navbar-brand{color:#1D1D1F;font-family:"Helvetica Neue",sans-serif;font-size:24px;}
+.hs1b1 .nav-link:hover,.hs1b1 .nav-link:focus,.hs1b1 .dropdown-item:hover,.hs1b1 .dropdown-item:focus{color:#000000;background-color:#F2F2F7;}
+.hs1b1 .dropdown-menu{background-color:#FFFFFF;border:0;border-radius:0;}
+.s1{min-height:150px;}
+.s1c0{min-height:150px;}
+.s1b1{width:25%;margin-left:3.33%;margin-top:12px;font-family:"Helvetica Neue",sans-serif;font-size:18px;color:#1F6FEB;text-align:left;min-height:26px;}
+.s1b2{width:93.33%;margin-left:3.33%;margin-top:6px;font-family:"Helvetica Neue",sans-serif;font-size:52px;color:#1D1D1F;text-align:center;min-height:70px;}
+.s2{min-height:570px;}
+.s2c0{min-height:570px;}
+.s2b1{width:90.02%;margin-left:4.99%;margin-top:20px;text-align:center;}
+.s2b2{width:90.02%;margin-left:4.99%;margin-top:14px;font-family:"Helvetica Neue",sans-serif;font-size:14px;color:#1F6FEB;text-align:left;min-height:22px;}
+.s2b3{width:90.02%;margin-left:4.99%;margin-top:4px;font-family:"Helvetica Neue",sans-serif;font-size:22px;color:#1D1D1F;text-align:left;min-height:37px;}
+.s2b4{width:90.02%;margin-left:4.99%;margin-top:6px;font-family:"Helvetica Neue",sans-serif;font-size:20px;color:#1D1D1F;text-align:left;min-height:28px;}
+.s2c1{min-height:570px;}
+.s2b5{width:90%;margin-left:5%;margin-top:20px;text-align:center;}
+.s2b6{width:90%;margin-left:5%;margin-top:14px;font-family:"Helvetica Neue",sans-serif;font-size:14px;color:#1F6FEB;text-align:left;min-height:22px;}
+.s2b7{width:90%;margin-left:5%;margin-top:4px;font-family:"Helvetica Neue",sans-serif;font-size:22px;color:#1D1D1F;text-align:left;min-height:37px;}
+.s2b8{width:90%;margin-left:5%;margin-top:6px;font-family:"Helvetica Neue",sans-serif;font-size:20px;color:#C62828;text-align:left;min-height:28px;}
+.s2b9{width:90%;margin-left:5%;margin-top:2px;font-family:"Helvetica Neue",sans-serif;font-size:16px;color:#6E6E73;text-align:left;min-height:24px;}
+.s2c2{min-height:570px;}
+.s2b10{width:90%;margin-left:5%;margin-top:20px;text-align:center;}
+.s2b11{width:90%;margin-left:5%;margin-top:14px;font-family:"Helvetica Neue",sans-serif;font-size:14px;color:#6E6E73;text-align:left;min-height:22px;}
+.s2b12{width:90%;margin-left:5%;margin-top:4px;font-family:"Helvetica Neue",sans-serif;font-size:22px;color:#1D1D1F;text-align:left;min-height:37px;}
+.s2b13{width:90%;margin-left:5%;margin-top:6px;font-family:"Helvetica Neue",sans-serif;font-size:20px;color:#1D1D1F;text-align:left;min-height:28px;}
+.s3{min-height:570px;}
+.s3c0{min-height:570px;}
+.s3b1{width:90.02%;margin-left:4.99%;margin-top:20px;text-align:center;}
+.s3b2{width:90.02%;margin-left:4.99%;margin-top:14px;font-family:"Helvetica Neue",sans-serif;font-size:14px;color:#6E6E73;text-align:left;min-height:22px;}
+.s3b3{width:90.02%;margin-left:4.99%;margin-top:4px;font-family:"Helvetica Neue",sans-serif;font-size:22px;color:#1D1D1F;text-align:left;min-height:37px;}
+.s3b4{width:90.02%;margin-left:4.99%;margin-top:6px;font-family:"Helvetica Neue",sans-serif;font-size:20px;color:#1D1D1F;text-align:left;min-height:28px;}
+.s3c1{min-height:570px;}
+.s3b5{width:90%;margin-left:5%;margin-top:20px;text-align:center;}
+.s3b6{width:90%;margin-left:5%;margin-top:14px;font-family:"Helvetica Neue",sans-serif;font-size:14px;color:#C62828;text-align:left;min-height:22px;}
+.s3b7{width:90%;margin-left:5%;margin-top:4px;font-family:"Helvetica Neue",sans-serif;font-size:22px;color:#1D1D1F;text-align:left;min-height:37px;}
+.s3b8{width:90%;margin-left:5%;margin-top:6px;font-family:"Helvetica Neue",sans-serif;font-size:20px;color:#1D1D1F;text-align:left;min-height:28px;}
+.s3c2{min-height:570px;}
+.s3b9{width:90%;margin-left:5%;margin-top:20px;text-align:center;}
+.s3b10{width:90%;margin-left:5%;margin-top:14px;font-family:"Helvetica Neue",sans-serif;font-size:14px;color:#6E6E73;text-align:left;min-height:22px;}
+.s3b11{width:90%;margin-left:5%;margin-top:4px;font-family:"Helvetica Neue",sans-serif;font-size:22px;color:#1D1D1F;text-align:left;min-height:37px;}
+.s3b12{width:90%;margin-left:5%;margin-top:6px;font-family:"Helvetica Neue",sans-serif;font-size:20px;color:#1D1D1F;text-align:left;min-height:28px;}
+</style>
+</head>
+<body>
+<div class="container-fluid">
+<div class="row g-0 wolf-section hs1">
+<div class="hs1c0 col-12 col-md-12 col-lg-12 col-xl-12">
+<nav class="navbar navbar-expand-md wolf-block hs1b1">
+<div class="container-fluid">
+<a class="navbar-brand" href="#">Shop</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar1" aria-controls="navbar1" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="navbar1">
+<ul class="navbar-nav">
+<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+<li class="nav-item"><a class="nav-link active" aria-current="page" href="shop.html">Shop</a></li>
+</ul>
+</div>
+</div>
+</nav>
+</div>
+</div>
+</div>
+<div class="container-fluid">
+<div class="row g-0 wolf-section s1">
+<div class="s1c0 col-12 col-md-12 col-lg-12 col-xl-12">
+<a href="index.html" target="_self" style="text-decoration:none;color:inherit"><div class="wolf-block s1b1">‹ Home</div>
+</a>
+<div class="wolf-block s1b2">Shop</div>
+</div>
+</div>
+</div>
+<div class="container-fluid">
+<div class="row g-0 wolf-section s2">
+<div class="s2c0 col-12 col-md-4 col-lg-4 col-xl-4">
+<div class="wolf-block s2b1"><a href="product-ceramic-mug.html"><img class="wolf-img" src="shop/p0c2adaa1b276t.JPG" alt="Ceramic Mug"></a></div>
+<a href="product-ceramic-mug.html" target="_self" style="text-decoration:none;color:inherit"><div class="wolf-block s2b2">NEW</div>
+</a>
+<a href="product-ceramic-mug.html" target="_self" style="text-decoration:none;color:inherit"><div class="wolf-block s2b3">Ceramic Mug</div>
+</a>
+<a href="product-ceramic-mug.html" target="_self" style="text-decoration:none;color:inherit"><div class="wolf-block s2b4">$24.00</div>
+</a>
+</div>
+<div class="s2c1 col-12 col-md-4 col-lg-4 col-xl-4">
+<div class="wolf-block s2b5"><a href="product-soy-candle.html"><img class="wolf-img" src="shop/p54c35753a413t.JPG" alt="Soy Candle"></a></div>
+<a href="product-soy-candle.html" target="_self" style="text-decoration:none;color:inherit"><div class="wolf-block s2b6">SALE</div>
+</a>
+<a href="product-soy-candle.html" target="_self" style="text-decoration:none;color:inherit"><div class="wolf-block s2b7">Soy Candle</div>
+</a>
+<a href="product-soy-candle.html" target="_self" style="text-decoration:none;color:inherit"><div class="wolf-block s2b8">$18.00</div>
+</a>
+<a href="product-soy-candle.html" target="_self" style="text-decoration:none;color:inherit"><div class="wolf-block s2b9">Was $22.00</div>
+</a>
+</div>
+<div class="s2c2 col-12 col-md-4 col-lg-4 col-xl-4">
+<div class="wolf-block s2b10"><a href="product-canvas-tote-bag.html"><img class="wolf-img" src="shop/pf0efe525626bt.JPG" alt="Canvas Tote Bag"></a></div>
+<a href="product-canvas-tote-bag.html" target="_self" style="text-decoration:none;color:inherit"><div class="wolf-block s2b11">Accessories</div>
+</a>
+<a href="product-canvas-tote-bag.html" target="_self" style="text-decoration:none;color:inherit"><div class="wolf-block s2b12">Canvas Tote Bag</div>
+</a>
+<a href="product-canvas-tote-bag.html" target="_self" style="text-decoration:none;color:inherit"><div class="wolf-block s2b13">$32.00</div>
+</a>
+</div>
+</div>
+</div>
+<div class="container-fluid">
+<div class="row g-0 wolf-section s3">
+<div class="s3c0 col-12 col-md-4 col-lg-4 col-xl-4">
+<div class="wolf-block s3b1"><a href="product-sun-cap.html"><img class="wolf-img" src="shop/pbd600ea8d0b8t.JPG" alt="Sun Cap"></a></div>
+<a href="product-sun-cap.html" target="_self" style="text-decoration:none;color:inherit"><div class="wolf-block s3b2">Accessories</div>
+</a>
+<a href="product-sun-cap.html" target="_self" style="text-decoration:none;color:inherit"><div class="wolf-block s3b3">Sun Cap</div>
+</a>
+<a href="product-sun-cap.html" target="_self" style="text-decoration:none;color:inherit"><div class="wolf-block s3b4">$28.00</div>
+</a>
+</div>
+<div class="s3c1 col-12 col-md-4 col-lg-4 col-xl-4">
+<div class="wolf-block s3b5"><a href="product-herb-planter.html"><img class="wolf-img" src="shop/pbcd3d1631338t.JPG" alt="Herb Planter"></a></div>
+<a href="product-herb-planter.html" target="_self" style="text-decoration:none;color:inherit"><div class="wolf-block s3b6">SOLD OUT</div>
+</a>
+<a href="product-herb-planter.html" target="_self" style="text-decoration:none;color:inherit"><div class="wolf-block s3b7">Herb Planter</div>
+</a>
+<a href="product-herb-planter.html" target="_self" style="text-decoration:none;color:inherit"><div class="wolf-block s3b8">$36.00</div>
+</a>
+</div>
+<div class="s3c2 col-12 col-md-4 col-lg-4 col-xl-4">
+<div class="wolf-block s3b9"><a href="product-lavender-soap-set.html"><img class="wolf-img" src="shop/p09b8b4f6c517t.JPG" alt="Lavender Soap Set"></a></div>
+<a href="product-lavender-soap-set.html" target="_self" style="text-decoration:none;color:inherit"><div class="wolf-block s3b10">Care</div>
+</a>
+<a href="product-lavender-soap-set.html" target="_self" style="text-decoration:none;color:inherit"><div class="wolf-block s3b11">Lavender Soap Set</div>
+</a>
+<a href="product-lavender-soap-set.html" target="_self" style="text-decoration:none;color:inherit"><div class="wolf-block s3b12">$15.00</div>
+</a>
+</div>
+</div>
+</div>
+<script src="wolf_frameworks/bootstrap-5.3.9/bootstrap.bundle.min.js"></script>
+</body>
+</html>
